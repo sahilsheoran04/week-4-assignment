@@ -2,7 +2,7 @@
 
 ## Student Information
 
-- **Name:** Raj Chaudhary
+- **Name:** Sahil Sheoran
 - **Assignment:** Azure Cloud Fundamentals and Data Pipeline Implementation using ADF
 - **Technology:** Microsoft Azure
 - **Services Used:**
